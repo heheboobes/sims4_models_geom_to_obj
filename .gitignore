@@ -1,0 +1,26 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- Извлечённые меши (регенерируются утилитой ts4mesh.py) ---
+extracted/
+*.geom
+*.obj
+*_front.png
+*_side.png
+
+# --- Сам мод WickedWhims (чужой контент, большие бинарники) ---
+WickedWhimsMod/
+*.package
+*.ts4script
+
+# --- Медиа и служебные файлы ---
+*.mp4
+
+# --- ОС ---
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
